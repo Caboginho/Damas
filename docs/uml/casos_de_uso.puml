@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor Jogador1
+actor Jogador2
+rectangle Damas {
+ usecase "Iniciar partida" as U1
+ usecase "Selecionar peça" as U2
+ usecase "Realizar movimento" as U3
+ usecase "Capturar peça" as U4
+ usecase "Consultar estado do jogo" as U5
+}
+Jogador1 --> U1
+Jogador2 --> U1
+Jogador1 --> U2
+Jogador2 --> U2
+U2 --> U3
+U3 .> U4 : <<extend>>
+Jogador1 --> U5
+Jogador2 --> U5
+@enduml

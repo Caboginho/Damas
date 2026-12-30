@@ -1,0 +1,14 @@
+@startuml
+class Damas
+class GameController
+class Board
+class Move
+class GamePanel
+class SoundManager
+Damas --> GameController
+Damas --> GamePanel
+GamePanel --> GameController
+GameController --> Board
+GameController --> Move
+GamePanel --> SoundManager
+@enduml
